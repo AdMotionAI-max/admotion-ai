@@ -71,7 +71,7 @@ export async function POST(request: Request) {
       input: {
         prompt,
         duration: 5,
-        aspect_ratio: aspectRatio,
+      aspect_ratio: aspectRatio as "16:9" | "9:16" | "1:1",
         resolution: "768P",
         prompt_expansion_mode: "disabled",
         enable_safety_checker: true,
